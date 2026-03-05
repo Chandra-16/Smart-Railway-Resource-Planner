@@ -140,19 +140,19 @@ The system includes an interactive **Streamlit dashboard** where users can:
 ## Project Structure
 
 Smart-Railway-Resource-Planner
-
-data/
-    railway_data.csv
-
-model/
-    demand_model.pkl
-
-generate_data.py
-train_model.py
-app.py
-
-requirements.txt
-README.md
+│
+├── data
+│   └── railway_data.csv
+│
+├── model
+│   └── demand_model.pkl
+│
+├── generate_data.py
+├── train_model.py
+├── app.py
+│
+├── requirements.txt
+└── README.md
 
 ---
 
