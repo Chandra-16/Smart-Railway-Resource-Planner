@@ -138,7 +138,7 @@ The system includes an interactive **Streamlit dashboard** where users can:
 ---
 
 ## Project Structure
-
+```
 Smart-Railway-Resource-Planner
 │
 ├── data
@@ -153,7 +153,7 @@ Smart-Railway-Resource-Planner
 │
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## How to Run the Project
